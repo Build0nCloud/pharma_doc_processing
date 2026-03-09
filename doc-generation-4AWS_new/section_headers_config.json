@@ -1,0 +1,41 @@
+{
+  "document_categories": {
+    "engineering_study_protocol": {
+      "section_headers": [
+        "1. Objective",
+        "2. Scope", 
+        "3. Background/Overview",
+        "4. Product Impact",
+        "5. References",
+        "6. Procedures/Methods",
+        "7. Records",
+        "8. Deviations",
+        "9. Training Log"
+      ],
+      "header_variations": {
+        "1. Objective": ["objective", "objectives"],
+        "2. Scope": ["scope"],
+        "3. Background/Overview": ["background", "overview", "background overview", "background/overview"],
+        "4. Product Impact": ["product impact", "impact"],
+        "5. References": ["reference", "references"],
+        "6. Procedures/Methods": ["procedure", "procedures", "method", "methods", "procedure method", "procedures methods", "procedure(s)", "procedures(s)", "method(s)", "methods(s)", "procedure(s) method(s)", "procedures(s) methods(s)", "procedure(s)/method(s)", "procedures(s)/methods(s)"],
+        "7. Records": ["record", "records"],
+        "8. Deviations": ["deviation", "deviations"],
+        "9. Training Log": ["training log", "training"]
+      }
+    }
+  },
+  "static_content": {
+    "jcm": {
+      "dsmflex": {
+        "pp": {
+          "engineering_study_protocol": {
+            "8. Deviations": "Deviations must be included as part of the overall discussions in the Final Report if applicable. Known deviations should be approved prior to executing the changes or deviating from the protocol procedure (if possible).",
+            "7. Records": "The raw data, protocol, and final report (including associated documentation) will be maintained according to the Record Retention Policy. Raw data will be attached to the final report.",
+            "9. Training Log": "With my signature I confirm that:\nI have read the engineering study.\nI have received any applicable training materials.\nI understand the requirements and responsibilities applicable to them as they are detailed in the engineering study."
+          }
+        }
+      }
+    }
+  }
+}

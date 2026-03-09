@@ -1,0 +1,92 @@
+{
+  "processing_limits": {
+    "max_guidance_size": 15000,
+    "compliance_regeneration_limit": 1500,
+    "target_summary_size": 6000,
+    "default_search_top": 10,
+    "default_max_iterations": 5
+  },
+  "search_configuration": {
+    "semantic_search_broad_top": 20,
+    "semantic_search_extended_top": 10,
+    "sample_sections_top": 3,
+    "validation_search_top": 5,
+    "style_info_search_top": 5,
+    "max_broad_queries": 4,
+    "max_fallback_queries": 5,
+    "max_key_terms": 5
+  },
+  "content_sizing": {
+    "content_snippet_size": 300,
+    "objective_example_truncate": 200,
+    "objective_context_truncate": 300,
+    "guidance_response_preview": 200,
+    "query_log_truncate": 30,
+    "query_context_truncate": 50
+  },
+  "ai_model_parameters": {
+    "temperature_creative": 0.7,
+    "temperature_content": 0.4,
+    "temperature_balanced": 0.3,
+    "temperature_precise": 0.2,
+    "temperature_exact": 0.1,
+    "max_tokens_query_gen": 200,
+    "max_tokens_objective": 500,
+    "max_tokens_guidance": 1500,
+    "max_tokens_content_gen": 1500,
+    "max_tokens_summary": 4000,
+    "max_tokens_compliance": 1000,
+    "max_tokens_validation": 2000,
+    "max_tokens_content": 2000,
+    "max_sample_objectives": 3
+  },
+  "validation_scores": {
+    "min_validation_score": 1,
+    "max_validation_score": 10
+  },
+  "display_limits": {
+    "top_background_docs_display": 5,
+    "content_preview_long": 500,
+    "content_preview_medium": 400,
+    "content_preview_short": 200,
+    "content_preview_mini": 100,
+    "diagram_summary_length": 200,
+    "max_compliance_issues_display": 3,
+    "user_scope_preview": 100
+  },
+  "revision_configuration": {
+    "default_search_top": 10,
+    "background_search_top": 5,
+    "background_search_limit": 3,
+    "max_background_materials": 8,
+    "max_search_terms": 5,
+    "section_header_max_length": 100,
+    "section_header_min_length": 3,
+    "section_header_max_words": 8,
+    "background_content_truncate": 800,
+    "temperature_revision": 0.2,
+    "max_tokens_revision": 2000
+  },
+  "extraction_config": {
+    "prepared_container_name": "background-docs-prepared",
+    "azure_openai_api_version": "2024-06-01",
+    "azure_openai_chat_model": "gpt-4o",
+    "image_size_threshold_mb": 15,
+    "image_target_size_mb": 10,
+    "max_caption_tokens": 200,
+    "caption_temperature": 0.0
+  },
+  "azure_config": {
+    "emb_backend": "azure",
+    "azure_openai_endpoint": "",
+    "azure_openai_embed_model": "text-embedding-3-large",
+    "azure_openai_api_version": "",
+    "azure_openai_chat_model": "gpt-4o",
+    "azure_search_endpoint": "",
+    "azure_storage_container_name": "sample-docs",
+    "index_name": "sample-docs",
+    "vector_dim": 3072,
+    "background_doc_index": "background-docs",
+    "background_doc_container": "background-docs"
+  }
+}
